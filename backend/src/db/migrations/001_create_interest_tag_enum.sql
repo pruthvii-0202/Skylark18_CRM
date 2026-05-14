@@ -1,0 +1,1 @@
+CREATE TYPE lead_interest_tag AS ENUM ('hot', 'warm', 'cold');
